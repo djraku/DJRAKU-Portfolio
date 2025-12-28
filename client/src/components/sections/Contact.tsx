@@ -30,9 +30,22 @@ export default function Contact() {
 
   function onSubmit(values: z.infer<typeof formSchema>) {
     console.log(values);
+    
+    // Construct the mailto link
+    const subject = encodeURIComponent(`Booking Inquiry from ${values.name}`);
+    const body = encodeURIComponent(
+      `Name: ${values.name}\n` +
+      `Email: ${values.email}\n` +
+      `Event Date: ${values.date}\n\n` +
+      `Message:\n${values.message}`
+    );
+    
+    // Open the user's email client
+    window.location.href = `mailto:rakeshroy302004@gmail.com?subject=${subject}&body=${body}`;
+
     toast({
-      title: "Message Sent!",
-      description: "Thanks for reaching out. We'll get back to you soon.",
+      title: "Opening Email Client",
+      description: "Preparing your message for DJRAKU...",
     });
     form.reset();
   }
