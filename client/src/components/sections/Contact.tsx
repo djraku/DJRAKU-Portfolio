@@ -58,17 +58,17 @@ export default function Contact() {
             </p>
 
             <div className="space-y-6 mb-10">
-              <a href="mailto:booking@djraku.com" className="flex items-center gap-4 text-gray-300 hover:text-white transition-colors group">
+              <a href="mailto:rakeshroy302004@gmail.com" className="flex items-center gap-4 text-gray-300 hover:text-white transition-colors group">
                 <div className="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center group-hover:border-primary group-hover:text-primary transition-colors">
                   <Mail size={20} />
                 </div>
-                <span className="text-lg">booking@djraku.com</span>
+                <span className="text-lg">rakeshroy302004@gmail.com</span>
               </a>
-              <a href="tel:+919876543210" className="flex items-center gap-4 text-gray-300 hover:text-white transition-colors group">
+              <a href="tel:+919782995078" className="flex items-center gap-4 text-gray-300 hover:text-white transition-colors group">
                 <div className="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center group-hover:border-primary group-hover:text-primary transition-colors">
                   <Phone size={20} />
                 </div>
-                <span className="text-lg">+91 987 654 3210</span>
+                <span className="text-lg">+91 9782995078</span>
               </a>
             </div>
 
