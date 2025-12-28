@@ -1,8 +1,8 @@
 import { motion } from "framer-motion";
-import gallery1 from "@assets/generated_images/crowd_dancing_at_a_rave.png";
+import gallery1 from "@assets/IMG_5251_1766908830220.PNG";
 import gallery2 from "@assets/generated_images/close_up_of_dj_mixer_deck.png";
 import gallery3 from "@assets/generated_images/abstract_neon_light_tunnel.png";
-import gallery4 from "@assets/generated_images/dark_club_atmosphere_with_neon_lights_and_silhouette_of_a_dj.png";
+import gallery4 from "@assets/IMG_5249_1766908830217.PNG";
 
 export default function Gallery() {
   const images = [

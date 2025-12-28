@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import aboutImg from "@assets/generated_images/professional_dj_portrait_with_moody_lighting.png";
+import aboutImg from "@assets/IMG_5252_1766908830219.PNG";
 import { Music, Speaker, Disc } from "lucide-react";
 
 export default function About() {

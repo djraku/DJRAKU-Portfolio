@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { Link } from "react-scroll";
 import { Button } from "@/components/ui/button";
-import heroBg from "@assets/generated_images/dark_club_atmosphere_with_neon_lights_and_silhouette_of_a_dj.png";
+import heroBg from "@assets/IMG_5249_1766908830217.PNG";
 
 export default function Hero() {
   return (
